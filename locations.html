@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Locations | Tea Talks Bar</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+    <!-- TOP ANNOUNCEMENT BAR -->
+    <div class="top-bar">
+        <div class="top-bar-left">
+            <span><i class="fa-solid fa-clock amber-text"></i> Open Daily: 7:00 AM – 11:00 PM</span>
+            <span><i class="fa-solid fa-location-dot amber-text"></i> 5 Branches in Nagpur</span>
+        </div>
+        <div class="top-bar-right">
+            <a href="tel:+919011858410"><i class="fa-solid fa-phone"></i> +91 90118 58410</a>
+            <a href="https://www.instagram.com/ttb_teatalksbar" target="_blank"><i class="fa-brands fa-instagram"></i> @ttb_teatalksbar</a>
+        </div>
+    </div>
+
+    <!-- MAIN NAVBAR -->
+    <nav class="navbar">
+        <a href="index.html" class="logo-wrap">
+            <img src="./assets/Main_logo.png" alt="Tea Talks Bar Logo" class="logo-img">
+            <div class="logo-text-box">
+                <span class="brand-title">Tea Talks <span class="amber-text">BAR</span></span>
+                <span class="brand-tagline">Sip • Talk • Connect</span>
+            </div>
+        </a>
+
+        <ul class="nav-menu">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="index.html#offers">WHAT WE OFFER</a></li>
+            <li><a href="about.html">ABOUT US</a></li>
+            <li><a href="index.html#menu">SPECIALS</a></li>
+            <li><a href="locations.html" class="active">LOCATIONS</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <a href="tel:+919011858410" class="btn-primary"><i class="fa-solid fa-phone"></i> Order / Call</a>
+            <button class="mobile-toggle" aria-label="Toggle Menu"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <!-- LOCATIONS BANNER -->
+    <header class="hero-wrapper" style="min-height: 45vh; padding: 4rem 5% 2rem;">
+        <div class="hero-content" style="text-align: center; max-width: 800px; margin: 0 auto;">
+            <div class="pill-badge"><i class="fa-solid fa-map-location-dot"></i> Store Locator</div>
+            <h1 class="hero-title">Find A <span class="serif-italic">Tea Talks Bar</span> Near You.</h1>
+            <p class="hero-description" style="margin: 0 auto 2rem;">
+                Visit any of our 5 thriving outlets in Nagpur for authentic hot chai, fresh shakes, and cozy hangout seating.
+            </p>
+        </div>
+    </header>
+
+    <!-- 5 LOCATIONS GRID -->
+    <section class="locator-section" style="padding-top: 2rem;">
+        <div class="locations-grid">
+            <!-- 1. Sakardara (Main) -->
+            <div class="location-card featured reveal-fade">
+                <div>
+                    <div class="loc-img-wrap">
+                        <img src="./assets/Sakardara_Branch.png" alt="Sakardara Main Branch">
+                    </div>
+                    <span class="loc-badge"><i class="fa-solid fa-store"></i> Flagship Store</span>
+                    <h3>Sakardara Branch</h3>
+                    <ul class="loc-info-list">
+                        <li>
+                            <i class="fa-solid fa-map-pin"></i>
+                            <span>455, Anand Nagar, Tiranga Square, Police Station Road, Sakardara, Nagpur 440024</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-clock"></i>
+                            <span>7:00 AM – 11:00 PM (All 7 Days)</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+91 90118 58410</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="loc-card-actions">
+                    <a href="tel:+919011858410" class="btn-loc-call"><i class="fa-solid fa-phone"></i> Call</a>
+                    <a href="https://maps.google.com/?q=Tea+Talks+Bar+Sakardara+Nagpur" target="_blank" class="btn-loc-dir"><i class="fa-solid fa-diamond-turn-right"></i> Directions</a>
+                </div>
+            </div>
+
+            <!-- 2. Sadar -->
+            <div class="location-card reveal-fade">
+                <div>
+                    <div class="loc-img-wrap">
+                        <img src="./assets/Sadar_Branch.png" alt="Sadar Branch">
+                    </div>
+                    <span class="loc-badge"><i class="fa-solid fa-store"></i> Central Nagpur</span>
+                    <h3>Sadar Branch</h3>
+                    <ul class="loc-info-list">
+                        <li>
+                            <i class="fa-solid fa-map-pin"></i>
+                            <span>Main Road, Sadar Bazar, Nagpur</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-clock"></i>
+                            <span>7:00 AM – 11:00 PM (All 7 Days)</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="loc-card-actions">
+                    <a href="tel:+919011858410" class="btn-loc-call"><i class="fa-solid fa-phone"></i> Call</a>
+                    <a href="https://maps.google.com/?q=Tea+Talks+Bar+Sadar+Nagpur" target="_blank" class="btn-loc-dir"><i class="fa-solid fa-diamond-turn-right"></i> Directions</a>
+                </div>
+            </div>
+
+            <!-- 3. Umred -->
+            <div class="location-card reveal-fade">
+                <div>
+                    <div class="loc-img-wrap">
+                        <img src="./assets/Umred_Branch.png" alt="Umred Branch">
+                    </div>
+                    <span class="loc-badge"><i class="fa-solid fa-store"></i> Highway Stop</span>
+                    <h3>Umred Branch</h3>
+                    <ul class="loc-info-list">
+                        <li>
+                            <i class="fa-solid fa-map-pin"></i>
+                            <span>Umred Highway Road, Nagpur District</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-clock"></i>
+                            <span>7:00 AM – 11:00 PM (All 7 Days)</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="loc-card-actions">
+                    <a href="tel:+919011858410" class="btn-loc-call"><i class="fa-solid fa-phone"></i> Call</a>
+                    <a href="https://maps.google.com/?q=Tea+Talks+Bar+Umred" target="_blank" class="btn-loc-dir"><i class="fa-solid fa-diamond-turn-right"></i> Directions</a>
+                </div>
+            </div>
+
+            <!-- 4. Mihan -->
+            <div class="location-card reveal-fade">
+                <div>
+                    <div class="loc-img-wrap">
+                        <img src="./assets/Mihan_Branch.png" alt="Mihan Branch">
+                    </div>
+                    <span class="loc-badge"><i class="fa-solid fa-store"></i> Tech & Corporate Zone</span>
+                    <h3>Mihan Branch</h3>
+                    <ul class="loc-info-list">
+                        <li>
+                            <i class="fa-solid fa-map-pin"></i>
+                            <span>MIHAN SEZ Campus Road, Nagpur</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-clock"></i>
+                            <span>7:00 AM – 11:00 PM (All 7 Days)</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="loc-card-actions">
+                    <a href="tel:+919011858410" class="btn-loc-call"><i class="fa-solid fa-phone"></i> Call</a>
+                    <a href="https://maps.google.com/?q=Tea+Talks+Bar+Mihan+Nagpur" target="_blank" class="btn-loc-dir"><i class="fa-solid fa-diamond-turn-right"></i> Directions</a>
+                </div>
+            </div>
+
+            <!-- 5. Manewada -->
+            <div class="location-card reveal-fade">
+                <div>
+                    <div class="loc-img-wrap">
+                        <img src="./assets/Manewada_Branch.png" alt="Manewada Branch">
+                    </div>
+                    <span class="loc-badge"><i class="fa-solid fa-store"></i> South Nagpur Hub</span>
+                    <h3>Manewada Branch</h3>
+                    <ul class="loc-info-list">
+                        <li>
+                            <i class="fa-solid fa-map-pin"></i>
+                            <span>Manewada Ring Road Square, Nagpur</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-clock"></i>
+                            <span>7:00 AM – 11:00 PM (All 7 Days)</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="loc-card-actions">
+                    <a href="tel:+919011858410" class="btn-loc-call"><i class="fa-solid fa-phone"></i> Call</a>
+                    <a href="https://maps.google.com/?q=Tea+Talks+Bar+Manewada+Nagpur" target="_blank" class="btn-loc-dir"><i class="fa-solid fa-diamond-turn-right"></i> Directions</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FLOATING CONTACT -->
+    <div class="floating-contact-bar">
+        <a href="https://wa.me/919011858410" target="_blank" class="float-btn float-whatsapp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="tel:+919011858410" class="float-btn float-phone"><i class="fa-solid fa-phone"></i></a>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a href="index.html" class="logo-wrap" style="color: #FFFFFF;">
+                    <img src="./assets/Main_logo.png" alt="Tea Talks Bar Logo" class="logo-img">
+                    <div class="logo-text-box">
+                        <span class="brand-title" style="color: #FFFFFF;">Tea Talks <span class="amber-text">BAR</span></span>
+                        <span class="brand-tagline" style="color: var(--accent-leaf);">Sip • Talk • Connect</span>
+                    </div>
+                </a>
+                <p>Visit us across our 5 convenient locations in Nagpur.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="locations.html">5 Outlets</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Hours</h4>
+                <p style="color: rgba(255,255,255,0.7);">7:00 AM – 11:00 PM Daily</p>
+            </div>
+            <div class="footer-links">
+                <h4>Contact</h4>
+                <p style="color: rgba(255,255,255,0.7);">+91 90118 58410</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div>&copy; 2026 Tea Talks Bar. All rights reserved.</div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
